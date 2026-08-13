@@ -4,7 +4,7 @@ ThunderPHP is a plugin-based PHP MVC framework — every feature, including the 
 
 ## Pages
 
-- **[Installation](Installation.md)** — running the install wizard, Standard vs. Minimal profiles, requirements.
+- **[Installation](https://github.com/ALS-Sanbox/thunderphp/wiki/Installation)** — running the install wizard, Standard vs. Minimal profiles, requirements.
 - **[Plugin Development](Plugin-Development.md)** — the plugin architecture, the hook system, and two easy-to-hit gotchas in the migration and autoloading systems.
 - **[Versioning](Versioning.md)** — how ThunderPHP's version number works.
 
